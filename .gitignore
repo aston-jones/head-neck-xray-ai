@@ -1,0 +1,24 @@
+# Local radiographs, annotations, training/validation manifests, and reports
+/data/
+/models/
+/outputs/
+*.dicom
+*.dcm
+*.pt
+*.pth
+*.zip
+
+# Python / OS development state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Do not commit local credentials
+.env
+.env.*
+*.pem
+*.key
